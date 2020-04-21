@@ -1,5 +1,7 @@
 
-Find the USB port in Device manager Comm ports
+# Find the USB port in Device manager Comm ports
+
+# Backup existing firmware
 
 `c:\Program Files\Python37\Lib\site-packages>esptool.py  --port COM3 --baud 115200 read_flash 0x00000 0x100000 sonoff-basic-backup.bin
 esptool.py v2.8
@@ -18,7 +20,8 @@ Stub running...
 Read 1048576 bytes at 0x0 in 98.6 seconds (85.1 kbit/s)...
 Hard resetting via RTS pin...`
 
-Wipe
+# Wipe
+
 `c:\Program Files\Python37\Lib\site-packages>esptool.py  --port COM3 erase_flash
 esptool.py v2.8
 Serial port COM3
