@@ -38,7 +38,8 @@ Erasing flash (this may take a while)...
 Chip erase completed successfully in 3.3s
 Hard resetting via RTS pin...`
 
-Flash Custom Firmware
+# Flash Custom Firmware
+
 `c:\Program Files\Python37\Lib\site-packages>esptool.py  --port COM3 write_flash -fs 1MB -fm dout 0x0  tasmota.bin
 esptool.py v2.8
 Serial port COM3
